@@ -2,7 +2,7 @@
 
 Which parts of a flight separate satisfied passengers from the rest? This project compares three classification models on about 130,000 airline survey responses and looks at which services matter most.
 
-Course project, Introduction to Machine Learning (EEN 352), Pamukkale University, Fall 2026. The notebooks are written in Turkish.
+A project by Elifnur Kaya. The notebooks are written in Turkish.
 
 ## Results
 
